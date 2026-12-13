@@ -1,34 +1,31 @@
-# Comprehensive Documentation
+# Documentation
 
-## PDF Research Categories
+Alpha Query Monitor indexes PDF research. There is no application to install or start.
 
-1. **Scientific Articles**: Peer-reviewed papers and research reports.
-2. **Datasheets**: Product specifications and user manuals.
-3. **Theses and Dissertations**: Comprehensive documents submitted in academia.
-4. **Conference Papers**: Research findings presented at conferences.
-5. **Technical Reports**: Detailed reports on engineering and technological applications.
+## Where things live
 
-## Directory Structure
+- `README.md` — purpose of the repo
+- `docs/INDEX.md` — this page
+- `docs/pdf-catalog.json` — topic categories and indexed files (source of truth)
+- `AGENTS.md` — agent map, task contract, verification loop, and approval gates
+- `.gitattributes` — Git LFS for PDFs and other large files
 
-- `/docs`
-  - `INDEX.md` - Comprehensive documentation of the project.
-  - `guidelines.md` - Additional usage guidelines.
+## Topics
 
-## Usage Guidelines
+Category names and file lists live only in `docs/pdf-catalog.json`. When adding a PDF, update `metadata.total_pdfs`, `by_category`, and `by_date` together.
 
-1. **Installation**: Clone the repository using:
-   ```bash
-   git clone https://github.com/brad446/alpha-query-monitor.git
-   ```
-2. **Setup**: Navigate into the project directory and install the required dependencies:
-   ```bash
-   cd alpha-query-monitor
-   npm install
-   ```
-3. **Running the Application**: Start the application with:
-   ```bash
-   npm start
-   ```
-4. **Contributing**: Any contributions are welcomed! Please ensure to follow the guidelines set in `guidelines.md`. 
+## Clone
 
-5. **Contact**: For any queries, reach out to [your-email@example.com].
+```bash
+git clone https://github.com/brad446/alpha-query-monitor.git
+```
+
+## Check
+
+```bash
+python3 harness/verify.py
+```
+
+## Contributing
+
+Follow `AGENTS.md`.

@@ -1,0 +1,6 @@
+# Per-run loop memory (dead ends and attempt count).
+.harness/
+
+__pycache__/
+*.py[cod]
+.venv/
